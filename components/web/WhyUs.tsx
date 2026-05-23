@@ -112,7 +112,6 @@ export default function WhyUs() {
                 variants={cardVariants}
                 whileHover={{ y: -6 }}
                 className="group bg-sky-card border border-sky-border rounded-3xl p-8 hover:border-opacity-50 transition-all duration-300 relative overflow-hidden"
-                style={{ '--hover-color': item.color } as React.CSSProperties}
               >
                 {/* Hover corner glow */}
                 <div

@@ -14,7 +14,7 @@ const portfolioItems = [
     client: 'Valderama',
     category: 'Video',
     type: 'video',
-    description: 'Cinematic 3-minuten brand film voor Europa's top golfresort.',
+    description: "Cinematic 3-minuten brand film voor Europa's top golfresort.",
     result: '1.2M views organisch',
     color: '#E8FF47',
     span: 'lg:col-span-2',

@@ -96,7 +96,6 @@ export default function Process() {
                   {/* Content side */}
                   <div className={`${!isLeft ? 'lg:col-start-2 lg:row-start-1' : ''}`}>
                     <div className="flex items-start gap-5 bg-sky-card border border-sky-border rounded-3xl p-7 hover:border-opacity-50 transition-all duration-300 group"
-                      style={{ '--border-color': step.color } as React.CSSProperties}
                     >
                       {/* Number */}
                       <div className="flex-shrink-0">

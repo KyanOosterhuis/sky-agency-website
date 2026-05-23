@@ -1,8 +1,8 @@
 'use client';
 
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { useState } from 'react';
 import { Calendar, ArrowRight, Check, Globe, MessageCircle } from 'lucide-react';
 
 export default function WebCTA() {
